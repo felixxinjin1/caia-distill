@@ -1,0 +1,54 @@
+{
+  "student": "Qwen/Qwen2.5-1.5B-Instruct",
+  "teacher": "Qwen/Qwen2.5-7B-Instruct",
+  "name": "qwen1.5_strat_ce_n500_s0",
+  "mix": "stratified",
+  "loss": "ce",
+  "unfiltered": false,
+  "n": 500,
+  "epochs": 2,
+  "batch_size": 8,
+  "lr": 0.0002,
+  "kd_weight": 1.0,
+  "seed": 0,
+  "train_examples": 498,
+  "steps": 126,
+  "train_minutes": 1.2,
+  "history": [
+    {
+      "step": 20,
+      "ce": 0.22376635670661926,
+      "kd": 0.0
+    },
+    {
+      "step": 40,
+      "ce": 0.12488384544849396,
+      "kd": 0.0
+    },
+    {
+      "step": 60,
+      "ce": 0.14211122691631317,
+      "kd": 0.0
+    },
+    {
+      "step": 80,
+      "ce": 0.010656106285750866,
+      "kd": 0.0
+    },
+    {
+      "step": 100,
+      "ce": 0.01672259159386158,
+      "kd": 0.0
+    },
+    {
+      "step": 120,
+      "ce": 0.009025542996823788,
+      "kd": 0.0
+    },
+    {
+      "step": 126,
+      "ce": 0.08448243141174316,
+      "kd": 0.0
+    }
+  ]
+}

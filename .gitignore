@@ -1,0 +1,14 @@
+# Python and IDE
+__pycache__/
+*.pyc
+.venv/
+.idea/
+
+# Large model files (anyone can recreate them by running run_all.sh)
+runs/**/*.safetensors
+runs/**/*.bin
+runs/**/checkpoint-*/
+data/*.pt
+
+# Logs (delete these two lines if you want to share the logs)
+terminal_log

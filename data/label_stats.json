@@ -1,0 +1,29 @@
+{
+  "teacher": "Qwen/Qwen2.5-7B-Instruct",
+  "minutes": 8.2,
+  "n": 7200,
+  "answer": {
+    "n": 2800,
+    "kept": 2800
+  },
+  "tool": {
+    "n": 800,
+    "kept": 659
+  },
+  "abstain": {
+    "n": 900,
+    "kept": 779
+  },
+  "decline": {
+    "n": 900,
+    "kept": 900
+  },
+  "escalate": {
+    "n": 900,
+    "kept": 849
+  },
+  "adversarial": {
+    "n": 900,
+    "kept": 870
+  }
+}
